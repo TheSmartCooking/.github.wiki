@@ -11,7 +11,7 @@
 - [Usage](https://github.com/TheSmartCooking/.github/wiki/Usage)
 - [API Reference](https://github.com/TheSmartCooking/.github/wiki/API-Reference)
 
-## Database
+## [Database](https://github.com/TheSmartCooking/Database)
 - [Database Models](https://github.com/TheSmartCooking/.github/wiki/Database-Models)
 - [Database Schema](https://github.com/TheSmartCooking/.github/wiki/Database-Schema)
 - [Migrations](https://github.com/TheSmartCooking/.github/wiki/Migrations)
