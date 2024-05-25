@@ -10,6 +10,7 @@
 - [Configuration](https://github.com/TheSmartCooking/.github/wiki/Configuration)
 - [Usage](https://github.com/TheSmartCooking/.github/wiki/Usage)
 - [API Reference](https://github.com/TheSmartCooking/.github/wiki/API-Reference)
+- [What is a SRS?](https://github.com/TheSmartCooking/.github/wiki/What-is-a-SRS%3F)
 
 ## [Database](https://github.com/TheSmartCooking/Database)
 - [Database Models](https://github.com/TheSmartCooking/.github/wiki/Database-Models)
