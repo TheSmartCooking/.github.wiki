@@ -18,7 +18,7 @@
 - [Migrations](https://github.com/TheSmartCooking/.github/wiki/Migrations)
 - [Seeding Data](https://github.com/TheSmartCooking/.github/wiki/Seeding-Data)
 
-## API
+## [API](https://github.com/TheSmartCooking/API)
 - [API Overview](https://github.com/TheSmartCooking/.github/wiki/API-Overview)
 - [Authentication](https://github.com/TheSmartCooking/.github/wiki/Authentication)
 - [Authorization](https://github.com/TheSmartCooking/.github/wiki/Authorization)
