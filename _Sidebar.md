@@ -25,8 +25,8 @@
 - [REST API](https://github.com/TheSmartCooking/.github/wiki/REST-API)
 - [GraphQL API](https://github.com/TheSmartCooking/.github/wiki/GraphQL-API)
 
-## Frontend
-- [Frontend Architecture](https://github.com/TheSmartCooking/.github/wiki/Frontend-Architecture)
+## [Front-end](https://github.com/TheSmartCooking/Front-end)
+- [Front-end Architecture](https://github.com/TheSmartCooking/.github/wiki/Front-end-Architecture)
 - [Routing](https://github.com/TheSmartCooking/.github/wiki/Routing)
 - [State Management](https://github.com/TheSmartCooking/.github/wiki/State-Management)
 - [Components](https://github.com/TheSmartCooking/.github/wiki/Components)
